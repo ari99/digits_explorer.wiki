@@ -13,13 +13,13 @@ This project uses data from the Kaggle [Digit Recognizer](https://www.kaggle.com
 
 I demonstrate 3 techniques for actual submissions to the competition. 
 Here I list the 3 techniques and the corresponding public leaderboard results:
-**Logistic regression after using StandardScaler and KernelPCA on the data.**
+**Logistic regression after using StandardScaler and KernelPCA on the data.**  
 Rank:803 Accuracy:0.95714 Percentile:72%
 
-**Extreme gradient boost with parameters tuned via grid searching:**
+**Extreme gradient boost with parameters tuned via grid searching:**  
 Rank:462 Accuracy:0.97271 Percentile:42%
 
-**Voting ensemble:**
+**Voting ensemble:**  
 Rank:396 Accuracy:0.97657 Percentile:36%
 
 
