@@ -3,14 +3,38 @@ digits_gridsearch_plotter.py plots various xgboost parameter values and associat
 For example:  
 
 
-> python -u ./digits_xgb_gridsearch.py > cmd.log &
+> python -u ./digits_xgb_gridsearch.py > cmd.log &  
 > grep score cmd.log > score.log
 
   
 The resulting parameter plots are as follows:  
 
- colsample_bytree : float
-        Subsample ratio of columns when constructing each tree.
-![colsample](https://github.com/ari99/digits_explorer/blob/master/graph/colsample.png)
+ colsample_bytree : float  
+        Subsample ratio of columns when constructing each tree.  
+![colsample](https://github.com/ari99/digits_explorer/blob/master/graph/colsample.png)  
+
+max_depth : int  
+        Maximum tree depth for base learners.  
+![max_depth](https://github.com/ari99/digits_explorer/blob/master/graph/depth.png)
+
+n_estimators : int  
+        Number of boosted trees to fit.  
+![n_estimators](https://github.com/ari99/digits_explorer/blob/master/graph/estimators.png)  
+
+
+gamma : float  
+        Minimum loss reduction required to make a further partition on a leaf node of the tree.  
+![gamma](https://github.com/ari99/digits_explorer/blob/master/graph/gamma.png)  
+
+
+learning_rate : float  
+        Boosting learning rate (xgb's "eta")  
+![learning_rate](https://github.com/ari99/digits_explorer/blob/master/graph/learnRate.png)  
+
+subsample : float  
+        Subsample ratio of the training instance.  
+![subsample](https://github.com/ari99/digits_explorer/blob/master/graph/subsample.png)  
+
+
 
 
