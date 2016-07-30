@@ -13,7 +13,7 @@ The resulting parameter plots are as follows:
         Subsample ratio of columns when constructing each tree.  
 ![colsample](https://github.com/ari99/digits_explorer/blob/master/graph/colsample.png)  
 
-**max_depth** : _int _ 
+**max_depth** : _int_   
         Maximum tree depth for base learners.  
 ![max_depth](https://github.com/ari99/digits_explorer/blob/master/graph/depth.png)
 
