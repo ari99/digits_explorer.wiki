@@ -9,29 +9,29 @@ For example:
   
 The resulting parameter plots are as follows:  
 
- colsample_bytree : float  
+ **colsample_bytree** : _float_  
         Subsample ratio of columns when constructing each tree.  
 ![colsample](https://github.com/ari99/digits_explorer/blob/master/graph/colsample.png)  
 
-max_depth : int  
+**max_depth** : _int _ 
         Maximum tree depth for base learners.  
 ![max_depth](https://github.com/ari99/digits_explorer/blob/master/graph/depth.png)
 
-n_estimators : int  
+**n_estimators** : _int_  
         Number of boosted trees to fit.  
 ![n_estimators](https://github.com/ari99/digits_explorer/blob/master/graph/estimators.png)  
 
 
-gamma : float  
+**gamma** : _float_  
         Minimum loss reduction required to make a further partition on a leaf node of the tree.  
 ![gamma](https://github.com/ari99/digits_explorer/blob/master/graph/gamma.png)  
 
 
-learning_rate : float  
+**learning_rate** : _float_  
         Boosting learning rate (xgb's "eta")  
 ![learning_rate](https://github.com/ari99/digits_explorer/blob/master/graph/learnRate.png)  
 
-subsample : float  
+**subsample** : _float_  
         Subsample ratio of the training instance.  
 ![subsample](https://github.com/ari99/digits_explorer/blob/master/graph/subsample.png)  
 
