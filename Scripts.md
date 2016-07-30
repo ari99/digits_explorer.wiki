@@ -1,6 +1,6 @@
 ## Logistic Regression  
 
-**digits_logistic_regression_final.py**   
+**[digits_logistic_regression_final.py](https://github.com/ari99/digits_explorer/blob/master/digits_logistic_regression_final.py)**  
 Creates a submission file using standardization and kernel principal component analysis preprocessing and a logistic regression model.  
 **digits_pipelines_searchcv_lr.py**   
 Uses a randomized search to find optimal parameters for the kernel principal component analysis and logistic regression used in digits_logistic_regression_final.py .  
