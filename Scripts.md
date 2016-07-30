@@ -15,7 +15,7 @@ Plots the values of various xgboost parameters in relation to accuracy.  Uses th
   
 ## Voting Ensemble  
   
-**[digits_xgb_final.py](https://github.com/ari99/digits_explorer/blob/master/digits_voting_ensemble_explore.py)**  
+**[digits_voting_ensemble_explore.py](https://github.com/ari99/digits_explorer/blob/master/digits_voting_ensemble_explore.py)**  
 Outputs the accuracy of different estimators and their combined voting ensemble accuracy. This script can be used to see if an estimator increases or decreases the accuracy of the ensemble.  
 **[digits_voting_ensemble_final.py](https://github.com/ari99/digits_explorer/blob/master/digits_voting_ensemble_final.py)**  
 Creates a submission file using various estimators combined using voting ensemble.  
