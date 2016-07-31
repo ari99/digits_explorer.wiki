@@ -1,6 +1,6 @@
 Welcome to the digits_explorer wiki!
 
-The purpose of this project is to demonstrate various data science techniques using [pandas](http://pandas.pydata.org/),[scikit-learn](http://scikit-learn.org/stable/), and [xgboost](https://github.com/dmlc/xgboost) .
+The purpose of this project is to demonstrate various data science techniques using [pandas](http://pandas.pydata.org/), [scikit-learn](http://scikit-learn.org/stable/), and [xgboost](https://github.com/dmlc/xgboost) .
 Some of the demonstrated techniques include:
 * Using GridSearchCV to find optimal parameters for xgboost.
 * Plotting log output from grid search to visualize how each parameter relates to accuracy.
